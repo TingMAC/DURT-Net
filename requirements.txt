@@ -1,8 +1,9 @@
-# Install a mutually compatible torch / torchvision / CUDA stack separately.
-# Versions below follow the non-framework packages recorded in the source.
-numpy==1.24.4
-opencv-python==4.11.0.86
-PyYAML==6.0.2
-tqdm==4.67.1
-matplotlib==3.7.5
-scikit-image==0.21.0
+torch>=1.7.1
+torchvision>=0.8.2
+numpy
+opencv-python
+pyyaml
+scikit-image
+tqdm
+matplotlib
+lmdb
